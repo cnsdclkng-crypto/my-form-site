@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>student Portal</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: #f0f0f0;
+      margin: 0; padding: 20px;
+      color: #333;
+      max-width: 600px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    h1 {
+      color: #1d3557;
+      text-align: center;
+    }
+    form {
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      margin-bottom: 30px;
+    }
+    input, textarea, button {
+      width: 100%;
+      margin-top: 10px;
+      padding: 10px;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+      box-sizing: border-box;
+      font-size: 1em;
+    }
+    button {
+      background: #1d3557;
+      color: white;
+      border: none;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #457b9d;
+    }
+    label {
+      font-weight: bold;
+      margin-top: 10px;
+      display: block;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Medal Registration</h1>
+  <form action="https://formsubmit.co/soniyadavaky@gmail.com" method="POST">
+    <input type="text" name="participant_name" placeholder="Participant Name" required />
+    <input type="email" name="participant_email" placeholder="Participant Email" required />
+    <input type="text" name="school" placeholder="School Name" required />
+    <input type="number" name="grade" placeholder="Grade/Class" min="1" max="12" required />
+    <textarea name="additional_info" rows="3" placeholder="Additional Information (optional)"></textarea>
+    
+    <input type="hidden" name="_captcha" value="false" />
+    <input type="hidden" name="_template" value="box" />
+
+    <button type="submit">Register for Medal</button>
+  </form>
+
+  <h1>Feedback</h1>
+  <form action="https://formsubmit.co/soniyadavaky@gmail.com" method="POST">
+    <input type="text" name="name" placeholder="Your Name" required />
+    <input type="email" name="email" placeholder="Your Email" required />
+    <textarea name="message" rows="4" placeholder="Your Feedback" required></textarea>
+
+    <input type="hidden" name="_captcha" value="false" />
+    <input type="hidden" name="_template" value="box" />
+
+    <button type="submit">Send Feedback</button>
+  </form>
+
+</body>
+</html>
